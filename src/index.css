@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Roboto:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", "Roboto", system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  
+  --color-gold-50: #FAF7EE;
+  --color-gold-100: #F7F1E2;
+  --color-gold-200: #EFE1C5;
+  --color-gold-300: #E1CCA1;
+  --color-gold-400: #D3B678;
+  --color-gold-500: #C5A059;
+  --color-gold-600: #A8823F;
+  --color-gold-700: #89652B;
+  --color-gold-800: #694B1B;
+  --color-gold-900: #463110;
+  
+  --color-luxury-slate: #1A1A1A;
+  --color-luxury-stone: #1C2434;
+  --color-luxury-sand: #F8F9FA;
+  --color-luxury-cream: #FAF9F6;
+}
+
+/* Base resets & styles custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F9FA;
+}
+::-webkit-scrollbar-thumb {
+  background: #E1CCA1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+

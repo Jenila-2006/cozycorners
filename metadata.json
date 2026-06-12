@@ -1,0 +1,6 @@
+{
+  "name": "CozyCorners",
+  "description": "Premium Spaces, Priceless Moments. A high-end luxury real estate platform and property discovery experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
